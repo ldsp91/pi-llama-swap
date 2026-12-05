@@ -1,0 +1,47 @@
+{
+	"name": "pi-llama-swap",
+	"version": "0.1.0",
+	"description": "Pi extension that registers a llama-swap provider with live model discovery, /login support, and automatic reasoning-capability detection.",
+	"type": "module",
+	"license": "MIT",
+	"keywords": [
+		"pi-package",
+		"pi",
+		"pi-coding-agent",
+		"pi-extension",
+		"llama-swap",
+		"llama.cpp",
+		"local-llm",
+		"provider",
+		"model-discovery",
+		"reasoning"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ldsp91/pi-llama-swap.git"
+	},
+	"homepage": "https://github.com/ldsp91/pi-llama-swap#readme",
+	"bugs": {
+		"url": "https://github.com/ldsp91/pi-llama-swap/issues"
+	},
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	},
+	"files": [
+		"index.ts",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"test": "node index.test.cjs"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"engines": {
+		"node": ">=22.14.0"
+	}
+}
